@@ -114,3 +114,11 @@ O arquivo [design/figma.js](design/figma.js) contém o design system completo (e
 A previsão usa [Open-Meteo](https://open-meteo.com/), com descrições WMO traduzidas, arredondamento de valores e formatação em português. A busca usa a base [GeoNames](https://www.geonames.org/). Consulte a [licença dos dados](https://creativecommons.org/licenses/by/4.0/), os [créditos](https://open-meteo.com/en/licence), os [termos do serviço](https://open-meteo.com/en/terms) e as [cotas](https://open-meteo.com/en/pricing). A licença dos dados não concede acesso comercial à API gratuita.
 
 O Gradle Wrapper está incluído. Para reproduzir a validação, execute `./gradlew testDebugUnitTest assembleDebug assembleDebugAndroidTest lintDebug`. A suíte local tem 16 testes. A compilação dos testes de interface não os executa. Para testá-los, use um emulador ou aparelho dedicado e o comando de testes conectados acima.
+
+### Resultados da primeira integração
+
+- Os 16 testes unitários passaram. O Lint de depuração indicou 19 avisos e nenhum erro. Os avisos incluem versões de dependências e a ausência de ícone monocromático.
+- O APK de depuração e o APK de testes instrumentados compilaram. Ainda falta executar os testes de interface em dispositivo dedicado e conferir os textos em telas pequenas, especialmente na tela Sobre.
+- Para gerar o Android App Bundle localmente, execute `./gradlew :app:bundleRelease`. A compilação passou com R8. A configuração de assinatura de distribuição fica fora do projeto.
+- A consulta de exemplo para Curitiba retornou dados atuais, horários e sete dias de previsão.
+- A importação no Figma gerou dois quadros de referência, sete telas, cinco componentes e 19 elementos com interações. No quadro offline 08A, a linha de créditos começa em 808 px e ultrapassa a altura de 800 px. Essa limitação foi observada no protótipo. Para evitar duplicações, use um documento vazio ao importar.
