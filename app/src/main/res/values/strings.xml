@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Céu Agora</string>
+    <string name="app_tagline">Previsão do tempo clara, rápida e sem cadastro</string>
+    <string name="cd_select_city">Selecionar cidade</string>
+    <string name="cd_refresh">Atualizar previsão</string>
+    <string name="cd_about">Sobre, tema e atribuições</string>
+    <string name="cd_favorite_add">Salvar cidade nos favoritos</string>
+    <string name="cd_favorite_remove">Remover cidade dos favoritos</string>
+</resources>
