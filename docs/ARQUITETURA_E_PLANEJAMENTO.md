@@ -58,3 +58,4 @@ flowchart TD
 2. **`Success`:** previsão completa com indicador discreto de atualização (`isRefreshing`) e banner âmbar de *Modo offline* quando `isStaleOffline = true`.
 3. **`Error`:** mensagens amigáveis em português específicas por tipo de falha (`UnknownHostException`, `SocketTimeoutException`, `IOException`, erro de leitura) com CTAs *Tentar novamente* e *Trocar cidade*.
 4. **Busca de cidades:** estado inicial (cidades salvas + capitais sugeridas), buscando (spinner), resultados com estrela de favorito, vazio (*Nenhuma cidade encontrada*) e erro de rede.
+5. **Sobre, tema e atribuições:** folha modal com rolagem vertical (`verticalScroll`) para telas pequenas, seletor de tema (Sistema/Claro/Escuro), créditos clicáveis (Open-Meteo, GeoNames, CC BY 4.0) e link acessível **Política de privacidade** (`https://politicasapp.lucasdeveloper.dev.br/ceu-agora/`) nos temas claro e escuro.

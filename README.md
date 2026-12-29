@@ -25,6 +25,8 @@
 
 O app consulta diretamente o Open-Meteo por HTTPS. A pesquisa envia o texto digitado. A previsão envia as coordenadas da cidade ou, por opção do usuário, da última localização aproximada disponível. A seleção fica salva e pode ser reutilizada nas próximas consultas. O app exclui as preferências e o cache do backup do Android. Limpar os dados do aplicativo apaga os registros locais.
 
+Na tela *Sobre, tema e atribuições* (com rolagem vertical garantida em telas pequenas), há um link clicável e acessível para a [Política de privacidade](https://politicasapp.lucasdeveloper.dev.br/ceu-agora/).
+
 ## Termos da API, atribuição e limites de monetização
 
 - **Licença dos dados:** os dados meteorológicos e de geocodificação do Open-Meteo são licenciados sob **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**.

@@ -106,4 +106,5 @@ intermediário do desenvolvedor recebe esses dados.
   5. Modo offline / Sobre e atribuição Open-Meteo
 - [ ] **Classificação indicativa:** Livre (conteúdo estritamente informativo/meteorológico).
 - [ ] **Conformidade Open-Meteo:** confirmar app marcado como **Gratuito**, **Não contém anúncios** e **Sem compras no app**.
-- [ ] **E-mail de suporte e URL da Política de Privacidade:** preencher no Play Console antes de enviar para revisão.
+- [ ] **E-mail de suporte:** preencher no Play Console antes de enviar para revisão.
+- [x] **URL da Política de Privacidade:** `https://politicasapp.lucasdeveloper.dev.br/ceu-agora/` (vinculada na seção Privacidade da tela Sobre do app).
