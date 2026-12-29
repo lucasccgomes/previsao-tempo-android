@@ -1,6 +1,10 @@
 package br.com.ceuagora.app.ui
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasAnyDescendant
+import androidx.compose.ui.test.hasScrollToIndexAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.performScrollToKey
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -46,9 +50,9 @@ class WeatherScreenUiTest {
             ),
             hourly = listOf(
                 HourlyForecast(
-                    timeIso = "2026-12-29T14:00",
-                    hourLabel = "Agora",
-                    temperatureC = 27.0,
+                    timeIso = "2026-12-29T15:00",
+                    hourLabel = "15:00",
+                    temperatureC = 26.0,
                     precipitationProbabilityPercent = 20,
                     isDay = true,
                     condition = WmoCodeMapper.mapCondition(2, true)
@@ -87,11 +91,19 @@ class WeatherScreenUiTest {
             }
         }
 
+        composeRule.onNodeWithText("Modo offline", substring = true).assertIsDisplayed()
         composeRule.onNodeWithText("São Paulo").assertIsDisplayed()
         composeRule.onNodeWithText("27°").assertIsDisplayed()
         composeRule.onNodeWithText("Parcialmente nublado").assertIsDisplayed()
         composeRule.onNodeWithText("Chuva").assertIsDisplayed()
         composeRule.onNodeWithText("Umidade").assertIsDisplayed()
+        composeRule.onNode(
+            hasScrollToIndexAction() and hasAnyDescendant(hasText("Umidade"))
+        ).performScrollToKey("attribution")
+        composeRule.onNodeWithText(
+            "Dados meteorológicos por Open-Meteo (CC BY 4.0) · Locais via GeoNames"
+        ).assertIsDisplayed()
+        composeRule.onNodeWithText("Sobre, tema, privacidade e licenças").assertIsDisplayed()
     }
 
     @Test
